@@ -6,8 +6,8 @@
 ## 2. 技术栈
 - 后端：Java 17、Spring Boot、MyBatis-Plus
 - 存储：MySQL、Redis
-- 中间件/组件：Redisson、Lua、RabbitMQ（或线程池/Redis Stream，按实际写）
-- 测试与工具：JMeter、Postman/Swagger、Git、Maven、Docker Compose（可选）
+- 中间件/组件：Redisson、Lua、Redis Stream
+- 测试与工具：JMeter、Postman/Swagger、Git、Maven、Docker Compose
 
 ## 3. 模块与架构
 - 商户查询缓存模块
@@ -36,7 +36,7 @@
 - HyperLogLog：UV 统计（12KB，误差 0.81%）
 
 ### 4.4 压测结果
-- 环境：本地 4C8G，JMeter 500 并发（按实际改）
+- 环境：本地 4C8G，JMeter 500 并发
 - 接口：商户查询
 - 优化前：QPS 400，平均响应 650ms
 - 优化后：QPS 3200，平均响应 85ms
